@@ -1,0 +1,8 @@
+
+{
+  "name": "CardiAI - Explainable Cardiac Disease Predictor",
+  "description": "An advanced AI-driven cardiac health analysis platform using integrated ECG and TMT data with explainable AI insights, 3D visualizations, and professional PDF reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
